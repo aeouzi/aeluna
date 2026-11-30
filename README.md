@@ -5,7 +5,7 @@
 **Aeouzi — creative developer & brand.**
 Quiet code. Loud details.
 
-[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-open_the_pond-111111?style=for-the-badge)](https://USERNAME.github.io/aeouzi/)
+[![Live Demo](https://img.shields.io/badge/▶_Live_Demo-open_the_pond-111111?style=for-the-badge)](https://aeouzi.github.io/aeluna/)
 
 </div>
 
@@ -27,13 +27,13 @@ A real-time, moonlit Japanese koi pond that runs right in your browser.
 - Fireflies and soft bloom lighting
 - **Drag** to look around
 
-**[▶ Open the live demo](https://USERNAME.github.io/aeouzi/)**
+**[▶ Open the live demo](https://aeouzi.github.io/aeluna/)**
 
 ## Run locally
 
 ```bash
-git clone https://github.com/USERNAME/aeouzi.git
-cd aeouzi
+git clone https://github.com/aeouzi/aeluna.git
+cd aeluna
 npx serve .
 ```
 
